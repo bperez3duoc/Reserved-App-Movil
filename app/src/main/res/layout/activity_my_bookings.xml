@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/gray_background"
+    android:padding="16dp">
+
+    <!-- TÍTULO DE LA PANTALLA -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mis Reservas"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/blue_primary"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <!--
+         FRAMELAYOUT: Permite superponer elementos.
+         Usamos esto para mostrar el círculo de carga ENCIMA de la lista.
+         android:layout_weight="1" hace que ocupe todo el espacio disponible.
+    -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- 1. CÍRCULO DE CARGA (ProgressBar) -->
+        <!-- Se muestra por defecto (visibility="visible") -->
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="visible"
+            android:indeterminateTint="@color/blue_primary"/>
+
+        <!-- 2. CONTENEDOR DE CONTENIDO -->
+        <!-- Se oculta por defecto (visibility="gone") hasta que carguen los datos -->
+        <LinearLayout
+            android:id="@+id/contentContainer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <!-- LISTA DE RESERVAS -->
+            <ListView
+                android:id="@+id/listViewBookings"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:divider="@android:color/transparent"
+                android:dividerHeight="10dp"/>
+
+            <!-- MENSAJE SI NO HAY RESERVAS -->
+            <!-- Se mostrará si la lista está vacía -->
+            <TextView
+                android:id="@+id/tvNoBookings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No tienes reservas activas."
+                android:gravity="center"
+                android:textSize="18sp"
+                android:visibility="gone"
+                android:layout_marginTop="50dp"/>
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- BOTÓN VOLVER AL INICIO -->
+    <Button
+        android:id="@+id/btnBackHome"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Volver al Home"
+        android:backgroundTint="@color/teal_700"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>

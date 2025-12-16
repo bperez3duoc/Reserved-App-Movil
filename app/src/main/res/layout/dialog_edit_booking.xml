@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@android:color/white"
+    android:minWidth="300dp">
+
+    <!-- Título del Popup -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Editar Reserva"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/blue_primary"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- SECCIÓN FECHAS -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Fechas de estadía:"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- ID: btnEditCheckIn -->
+    <Button
+        android:id="@+id/btnEditCheckIn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Entrada: --/--/----"
+        android:backgroundTint="@android:color/darker_gray"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- ID: btnEditCheckOut -->
+    <Button
+        android:id="@+id/btnEditCheckOut"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Salida: --/--/----"
+        android:backgroundTint="@android:color/darker_gray"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- SECCIÓN HUÉSPEDES -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Número de Huéspedes:"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="32dp">
+
+        <!-- ID: btnEditMinus -->
+        <Button
+            android:id="@+id/btnEditMinus"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:text="-"
+            android:textSize="20sp"
+            android:backgroundTint="@color/teal_700"/>
+
+        <!-- ID: tvEditGuests -->
+        <TextView
+            android:id="@+id/tvEditGuests"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginHorizontal="24dp"/>
+
+        <!-- ID: btnEditPlus -->
+        <Button
+            android:id="@+id/btnEditPlus"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:text="+"
+            android:textSize="20sp"
+            android:backgroundTint="@color/teal_700"/>
+    </LinearLayout>
+
+    <!-- ACCIONES (Guardar y Eliminar) -->
+
+    <!-- ID: btnSaveChanges -->
+    <Button
+        android:id="@+id/btnSaveChanges"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Guardar Cambios"
+        android:backgroundTint="@color/blue_primary"
+        android:textStyle="bold"/>
+
+    <!-- ID: btnDeleteBooking -->
+    <Button
+        android:id="@+id/btnDeleteBooking"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Eliminar Reserva"
+        android:backgroundTint="#D32F2F"
+        android:layout_marginTop="12dp"
+        android:textColor="@android:color/white"/>
+
+</LinearLayout>
